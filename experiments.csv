@@ -1,0 +1,6 @@
+Experiment_ID,Model,Feature_Extraction,Status
+E01,DummyClassifier,TF-IDF,Completed
+E02,DecisionTree,Surface Features,Completed
+E03,LogisticRegression,TF-IDF,Reported
+E04,LinearSVM,TF-IDF,Reported
+E05,ComplementNB,TF-IDF,Reported
